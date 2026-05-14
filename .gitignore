@@ -1,0 +1,25 @@
+# Model weights (auto-downloaded by ultralytics)
+*.pt
+
+# Videos (too large for git)
+*.mp4
+*.avi
+*.mov
+
+# Extracted frames
+frames/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Conda / pip
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
